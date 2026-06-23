@@ -1,0 +1,106 @@
+/* ===== Configurações gerais da página ===== */
+body {
+    /* Fonte simples e fácil de ler */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Cor de fundo suave (azul bem clarinho) */
+    background-color: #eef6f7;
+
+    /* Cor padrão do texto */
+    color: #333333;
+
+    /* Remove as margens padrão do navegador */
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Cabeçalho do blog ===== */
+.cabecalho {
+    /* Cor de fundo suave (verde água) para o cabeçalho */
+    background-color: #a8d8d8;
+
+    /* Centraliza o texto dentro do cabeçalho */
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+.cabecalho h1 {
+    margin: 0;
+    color: #2f4f4f;
+}
+
+.subtitulo {
+    font-style: italic;
+    color: #4a4a4a;
+}
+
+/* ===== Conteúdo principal ===== */
+.conteudo {
+    /* Limita a largura do conteúdo para não ficar muito espalhado */
+    max-width: 700px;
+
+    /* Centraliza o bloco de conteúdo na página */
+    margin: 30px auto;
+
+    background-color: #ffffff;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    /* Centraliza os elementos filhos (imagem, botão, mensagem) */
+    text-align: center;
+}
+
+/* Imagem do tema */
+.imagem-tema {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Parágrafo de texto introdutório */
+.texto p {
+    text-align: left;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+/* ===== Botão interativo ===== */
+.botao {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+    color: #ffffff;
+    background-color: #5fa8a0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Efeito ao passar o mouse por cima do botão */
+.botao:hover {
+    background-color: #4a8d86;
+}
+
+/* Mensagem motivacional que aparece após o clique */
+.mensagem {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #2f6f5e;
+    min-height: 24px;
+}
+
+/* ===== Rodapé ===== */
+.rodape {
+    text-align: center;
+    padding: 20px;
+    color: #777777;
+    font-size: 14px;
+}
